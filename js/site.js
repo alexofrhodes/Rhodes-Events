@@ -1782,12 +1782,10 @@
     const appEl = $("#info-app-updated");
     const dataEl = $("#info-data-updated");
     if (!appEl || !dataEl) return;
-    const appLabel = state.lang === "el" ? "Εφαρμογή" : "App";
-    const dataLabel = state.lang === "el" ? "Δεδομένα" : "Data";
-    const appStamp = fmtStamp(state.appUpdatedAt) || "—";
-    const dataStamp = fmtStamp(state.data && state.data.generated) || "—";
-    appEl.textContent = `${appLabel}: ${appStamp}`;
-    dataEl.textContent = `${dataLabel}: ${dataStamp}`;
+    // Same line on every Rhodes site (rhodes-kit): "App 28 Nov, 14:05 · Data 06 Nov, 15:22", English only.
+    const fmt = (v) => (v && window.RK && window.RK.formatStamp ? window.RK.formatStamp(v) : "") || "—";
+    appEl.textContent = `App ${fmt(state.appUpdatedAt)}`;
+    dataEl.textContent = `Data ${fmt(state.data && state.data.generated)}`;
   }
 
   async function detectAppUpdated() {
