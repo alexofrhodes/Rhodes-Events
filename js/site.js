@@ -941,16 +941,26 @@
     return d;
   }
 
+  function eventExplicitDates(ev) {
+    const raw = (ev && ev.dates) || [];
+    if (!Array.isArray(raw) || !raw.length) return [];
+    return [...new Set(raw.map((d) => String(d || "").slice(0, 10)).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)))].sort();
+  }
+
   function eventStart(ev) {
+    const picked = eventExplicitDates(ev);
+    if (picked.length) return picked[0];
     return ev.date || "";
   }
 
   function eventEnd(ev) {
+    const picked = eventExplicitDates(ev);
+    if (picked.length) return picked[picked.length - 1];
     return ev.endDate || ev.date || "";
   }
 
   function isMultiDay(ev) {
-    return Boolean(ev.endDate && ev.endDate !== ev.date);
+    return eventExplicitDates(ev).length > 1 || Boolean(ev.endDate && ev.endDate !== ev.date);
   }
 
   function isAllDay(ev) {
@@ -1005,6 +1015,8 @@
   }
 
   function eventOccursOn(ev, iso) {
+    const picked = eventExplicitDates(ev);
+    if (picked.length) return picked.includes(iso);
     if (!iso || !eventStart(ev)) return false;
     if (eventStart(ev) > iso || eventEnd(ev) < iso) return false;
     if (!isMultiDay(ev)) return true;
