@@ -1,7 +1,7 @@
 {
   "title": "Rhodes Events",
   "eventPages": true,
-  "generated": "2026-12-15T09:25:04",
+  "generated": "2026-12-15T09:42:35",
   "center": {
     "lat": 36.451456,
     "lng": 28.2234119,
@@ -17,6 +17,7 @@
       "date": "2026-10-21",
       "endDate": "2026-12-19",
       "time": "22:00",
+      "dates": [],
       "recurWeekdays": [
         6
       ],
@@ -43,6 +44,7 @@
       "date": "2026-10-27",
       "endDate": "2026-12-31",
       "time": "21:00",
+      "dates": [],
       "recurWeekdays": [
         5,
         6
@@ -72,6 +74,7 @@
       "date": "2026-10-30",
       "endDate": "2026-12-15",
       "time": "21:30",
+      "dates": [],
       "recurWeekdays": [
         5,
         6
@@ -101,6 +104,7 @@
       "date": "2026-11-04",
       "endDate": "2027-12-31",
       "time": "21:00",
+      "dates": [],
       "recurWeekdays": [
         3
       ],
@@ -129,6 +133,7 @@
       "date": "2026-11-05",
       "endDate": "2026-12-17",
       "time": "21:00",
+      "dates": [],
       "recurWeekdays": [
         4
       ],
@@ -155,6 +160,7 @@
       "date": "2026-11-07",
       "endDate": "2027-12-31",
       "time": "21:00",
+      "dates": [],
       "recurWeekdays": [
         5,
         6
@@ -184,6 +190,7 @@
       "date": "2026-11-13",
       "endDate": "2027-01-09",
       "time": "10:00",
+      "dates": [],
       "recurWeekdays": [
         2,
         3,
@@ -216,6 +223,7 @@
       "date": "2026-11-13",
       "endDate": "2027-04-23",
       "time": "22:00",
+      "dates": [],
       "recurWeekdays": [
         5
       ],
@@ -244,6 +252,7 @@
       "date": "2026-11-15",
       "endDate": "2027-01-12",
       "time": "18:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "10GR Boutique Hotel & Wine Bar",
       "locationOriginal": "10GR Boutique Hotel & Wine Bar",
@@ -270,6 +279,7 @@
       "date": "2026-11-28",
       "endDate": "2027-03-31",
       "time": "22:30",
+      "dates": [],
       "recurWeekdays": [
         6
       ],
@@ -298,6 +308,7 @@
       "date": "2026-12-01",
       "endDate": "2026-12-31",
       "time": "11:00",
+      "dates": [],
       "recurWeekdays": [
         6
       ],
@@ -326,6 +337,7 @@
       "date": "2026-12-06",
       "endDate": "2027-01-08",
       "time": "12:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Πλατεία Δημαρχείου, Ρόδος",
       "locationOriginal": "Πλατεία Δημαρχείου, Ρόδος",
@@ -350,6 +362,7 @@
       "date": "2026-12-09",
       "endDate": "2027-01-09",
       "time": "",
+      "dates": [],
       "recurWeekdays": [
         3,
         6
@@ -377,6 +390,7 @@
       "date": "2026-12-12",
       "endDate": "2027-01-03",
       "time": "12:00",
+      "dates": [],
       "recurWeekdays": [
         3,
         4,
@@ -409,6 +423,7 @@
       "date": "2026-12-12",
       "endDate": "2026-12-31",
       "time": "22:00",
+      "dates": [],
       "recurWeekdays": [
         6
       ],
@@ -435,6 +450,7 @@
       "date": "2026-12-14",
       "endDate": "2026-12-15",
       "time": "21:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Municipal Theater of Rhodes",
       "locationOriginal": "Δημοτικό Θέατρο Ρόδου",
@@ -461,6 +477,7 @@
       "date": "2026-12-15",
       "endDate": "",
       "time": "20:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "10GR Boutique Hotel & Wine Bar",
       "locationOriginal": "10GR Boutique Hotel & Wine Bar",
@@ -487,6 +504,7 @@
       "date": "2026-12-16",
       "endDate": "",
       "time": "08:30",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -511,6 +529,7 @@
       "date": "2026-12-16",
       "endDate": "",
       "time": "18:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου",
       "locationOriginal": "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου",
@@ -535,6 +554,7 @@
       "date": "2026-12-17",
       "endDate": "",
       "time": "20:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Municipal Theater of Rhodes",
       "locationOriginal": "Δημοτικό Θέατρο Ρόδου",
@@ -562,6 +582,7 @@
       "date": "2026-12-18",
       "endDate": "2026-12-20",
       "time": "11:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Inn of England",
       "locationOriginal": "Κατάλυμα της Αγγλίας",
@@ -588,6 +609,7 @@
       "date": "2026-12-18",
       "endDate": "",
       "time": "07:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Evangelismos Church",
       "locationOriginal": "Ιερός Καθεδρικός Ναός Ευαγγελισμού της Θεοτόκου",
@@ -614,6 +636,7 @@
       "date": "2026-12-18",
       "endDate": "",
       "time": "10:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Cyprus Square",
       "locationOriginal": "Πλατεία Κύπρου",
@@ -640,6 +663,7 @@
       "date": "2026-12-18",
       "endDate": "",
       "time": "18:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Church of Saint John the Baptist",
       "locationOriginal": "Ι.Ν. Αγίου Ιωάννου του Προδρόμου",
@@ -666,6 +690,7 @@
       "date": "2026-12-18",
       "endDate": "",
       "time": "19:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -690,6 +715,7 @@
       "date": "2026-12-18",
       "endDate": "",
       "time": "19:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Νεστορίδειο Μέλαθρο",
       "locationOriginal": "Νεστορίδειο Μέλαθρο",
@@ -714,6 +740,7 @@
       "date": "2026-12-18",
       "endDate": "",
       "time": "20:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Arion Palace",
       "locationOriginal": "Arion Palace",
@@ -740,6 +767,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "10:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Μουσικό Σχολείο Ρόδου",
       "locationOriginal": "Μουσικό Σχολείο Ρόδου",
@@ -764,6 +792,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "10:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Fanes Cultural Center",
       "locationOriginal": "Πολιτιστικό Κέντρο Φανών",
@@ -790,6 +819,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "11:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Κλειστό Γήπεδο Ιαλυσού",
       "locationOriginal": "Κλειστό Γήπεδο Ιαλυσού",
@@ -814,6 +844,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "16:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Church of Saint John the Baptist",
       "locationOriginal": "Ι.Ν. Αγίου Ιωάννου του Προδρόμου",
@@ -840,6 +871,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "18:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Evangelismos Church",
       "locationOriginal": "Ιερός Καθεδρικός Ναός Ευαγγελισμού της Θεοτόκου",
@@ -866,6 +898,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "19:30",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Γήπεδο Ακαδημιών Α.Ε.Σ. Ευκλή Σορωνής",
       "locationOriginal": "Γήπεδο Ακαδημιών Α.Ε.Σ. Ευκλή Σορωνής",
@@ -890,6 +923,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "19:30",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -914,6 +948,7 @@
       "date": "2026-12-19",
       "endDate": "",
       "time": "21:30",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -938,6 +973,7 @@
       "date": "2026-12-20",
       "endDate": "2026-12-24",
       "time": "",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -962,6 +998,7 @@
       "date": "2026-12-20",
       "endDate": "",
       "time": "13:30",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Arion Palace",
       "locationOriginal": "Arion Palace",
@@ -988,6 +1025,7 @@
       "date": "2026-12-21",
       "endDate": "",
       "time": "20:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -1012,6 +1050,7 @@
       "date": "2026-12-23",
       "endDate": "",
       "time": "21:15",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Municipal Theater of Rhodes",
       "locationOriginal": "Δημοτικό Θέατρο Ρόδου",
@@ -1038,6 +1077,7 @@
       "date": "2026-12-24",
       "endDate": "2026-12-26",
       "time": "",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -1062,6 +1102,14 @@
       "date": "2026-12-24",
       "endDate": "2027-01-06",
       "time": "",
+      "dates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-06"
+      ],
       "recurWeekdays": [],
       "location": "Καλαβάρδα Ρόδου",
       "locationOriginal": "Καλαβάρδα Ρόδου",
@@ -1090,6 +1138,7 @@
       "date": "2026-12-24",
       "endDate": "",
       "time": "",
+      "dates": [],
       "recurWeekdays": [],
       "location": "PIER Food Café",
       "locationOriginal": "PIER Food Café",
@@ -1116,6 +1165,7 @@
       "date": "2026-12-24",
       "endDate": "",
       "time": "18:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Κοιλάδα της Νύμφης",
       "locationOriginal": "Κοιλάδα της Νύμφης",
@@ -1140,6 +1190,7 @@
       "date": "2026-12-24",
       "endDate": "",
       "time": "20:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -1165,6 +1216,7 @@
       "date": "2026-12-24",
       "endDate": "",
       "time": "22:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -1189,6 +1241,7 @@
       "date": "2026-12-24",
       "endDate": "",
       "time": "22:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Διονύσιον Παλλάς",
       "locationOriginal": "Διονύσιον Παλλάς",
@@ -1213,6 +1266,7 @@
       "date": "2026-12-25",
       "endDate": "",
       "time": "11:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Κοιλάδα της Νύμφης",
       "locationOriginal": "Κοιλάδα της Νύμφης",
@@ -1237,6 +1291,7 @@
       "date": "2026-12-25",
       "endDate": "",
       "time": "18:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων",
       "locationOriginal": "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων",
@@ -1261,6 +1316,7 @@
       "date": "2026-12-25",
       "endDate": "",
       "time": "21:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Manousos City Hotel",
       "locationOriginal": "Manousos City Hotel",
@@ -1287,6 +1343,7 @@
       "date": "2026-12-25",
       "endDate": "",
       "time": "21:30",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Central Square of Ialyssos",
       "locationOriginal": "Κεντρική Πλατεία Ιαλυσού",
@@ -1313,6 +1370,7 @@
       "date": "2026-12-26",
       "endDate": "2026-12-31",
       "time": "",
+      "dates": [],
       "recurWeekdays": [],
       "location": "",
       "locationOriginal": "",
@@ -1337,6 +1395,7 @@
       "date": "2026-12-27",
       "endDate": "",
       "time": "15:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "ΠΛΑΤΕΙΑ ΙΑΛΥΣΟΥ",
       "locationOriginal": "ΠΛΑΤΕΙΑ ΙΑΛΥΣΟΥ",
@@ -1361,6 +1420,7 @@
       "date": "2026-12-27",
       "endDate": "",
       "time": "16:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Παλαιό Σχολείο Κατταβιάς",
       "locationOriginal": "Παλαιό Σχολείο Κατταβιάς",
@@ -1385,6 +1445,7 @@
       "date": "2026-12-28",
       "endDate": "",
       "time": "19:00",
+      "dates": [],
       "recurWeekdays": [],
       "location": "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»",
       "locationOriginal": "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»",
@@ -1657,66 +1718,6 @@
       "lng": 28.235784620046616,
       "map": "https://www.google.com/maps?q=36.439944117344815,28.235784620046616"
     },
-    "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων": {
-      "name": "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»": {
-      "name": "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Dot": {
-      "name": "Dot",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Dot",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου": {
-      "name": "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Πλατεία Δημαρχείου, Ρόδος": {
-      "name": "Πλατεία Δημαρχείου, Ρόδος",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Πλατεία Δημαρχείου, Ρόδος",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Κοιλάδα της Νύμφης": {
-      "name": "Κοιλάδα της Νύμφης",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Κοιλάδα της Νύμφης",
-      "nameTranslated": "",
-      "map": ""
-    },
     "Παλαιό Σχολείο Κατταβιάς": {
       "name": "Παλαιό Σχολείο Κατταβιάς",
       "website": "",
@@ -1724,36 +1725,6 @@
       "media": "",
       "mediaRows": [],
       "nameOriginal": "Παλαιό Σχολείο Κατταβιάς",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Κλειστό Γήπεδο Ιαλυσού": {
-      "name": "Κλειστό Γήπεδο Ιαλυσού",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Κλειστό Γήπεδο Ιαλυσού",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Νεστορίδειο Μέλαθρο": {
-      "name": "Νεστορίδειο Μέλαθρο",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Νεστορίδειο Μέλαθρο",
-      "nameTranslated": "",
-      "map": ""
-    },
-    "Δημοτικό Θέατρο Ρόδου (Rhodes Municipal Theatre)": {
-      "name": "Δημοτικό Θέατρο Ρόδου (Rhodes Municipal Theatre)",
-      "website": "",
-      "notes": "",
-      "media": "",
-      "mediaRows": [],
-      "nameOriginal": "Δημοτικό Θέατρο Ρόδου (Rhodes Municipal Theatre)",
       "nameTranslated": "",
       "map": ""
     },
@@ -1777,13 +1748,13 @@
       "nameTranslated": "",
       "map": ""
     },
-    "Μουσείο Νεοελληνικής Τέχνης Δήμου Ρόδου": {
-      "name": "Μουσείο Νεοελληνικής Τέχνης Δήμου Ρόδου",
+    "Δημοτικό Θέατρο Ρόδου (Rhodes Municipal Theatre)": {
+      "name": "Δημοτικό Θέατρο Ρόδου (Rhodes Municipal Theatre)",
       "website": "",
       "notes": "",
       "media": "",
       "mediaRows": [],
-      "nameOriginal": "Μουσείο Νεοελληνικής Τέχνης Δήμου Ρόδου",
+      "nameOriginal": "Δημοτικό Θέατρο Ρόδου (Rhodes Municipal Theatre)",
       "nameTranslated": "",
       "map": ""
     },
@@ -1797,6 +1768,16 @@
       "nameTranslated": "",
       "map": ""
     },
+    "Κλειστό Γήπεδο Ιαλυσού": {
+      "name": "Κλειστό Γήπεδο Ιαλυσού",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Κλειστό Γήπεδο Ιαλυσού",
+      "nameTranslated": "",
+      "map": ""
+    },
     "Διονύσιον Παλλάς": {
       "name": "Διονύσιον Παλλάς",
       "website": "",
@@ -1807,6 +1788,16 @@
       "nameTranslated": "",
       "map": ""
     },
+    "Νεστορίδειο Μέλαθρο": {
+      "name": "Νεστορίδειο Μέλαθρο",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Νεστορίδειο Μέλαθρο",
+      "nameTranslated": "",
+      "map": ""
+    },
     "ΠΛΑΤΕΙΑ ΙΑΛΥΣΟΥ": {
       "name": "ΠΛΑΤΕΙΑ ΙΑΛΥΣΟΥ",
       "website": "",
@@ -1814,6 +1805,76 @@
       "media": "",
       "mediaRows": [],
       "nameOriginal": "ΠΛΑΤΕΙΑ ΙΑΛΥΣΟΥ",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Κοιλάδα της Νύμφης": {
+      "name": "Κοιλάδα της Νύμφης",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Κοιλάδα της Νύμφης",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων": {
+      "name": "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Αίθουσα Πολιτιστικών Εκδηλώσεων Λαέρμων",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Πλατεία Δημαρχείου, Ρόδος": {
+      "name": "Πλατεία Δημαρχείου, Ρόδος",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Πλατεία Δημαρχείου, Ρόδος",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Μουσείο Νεοελληνικής Τέχνης Δήμου Ρόδου": {
+      "name": "Μουσείο Νεοελληνικής Τέχνης Δήμου Ρόδου",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Μουσείο Νεοελληνικής Τέχνης Δήμου Ρόδου",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Dot": {
+      "name": "Dot",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Dot",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»": {
+      "name": "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Αίθουσα Πολιτιστικού & Λαογραφικού Συλλόγου Σορωνής Ρόδου «Το Αμπερνάλλι»",
+      "nameTranslated": "",
+      "map": ""
+    },
+    "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου": {
+      "name": "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου",
+      "website": "",
+      "notes": "",
+      "media": "",
+      "mediaRows": [],
+      "nameOriginal": "Θεατράκι Διεύθυνσης Πολιτισμού Δήμου Ρόδου",
       "nameTranslated": "",
       "map": ""
     }
