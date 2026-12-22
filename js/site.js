@@ -967,14 +967,13 @@
     return !(ev.time || "").trim();
   }
 
-  /** Within one calendar day: multi all-day → all-day → multi timed → timed; then time; then title. */
+  /** Within one calendar day: multi all-day → all-day → all timed by HH:MM; then title. */
   function eventSortTier(ev) {
     const multi = isMultiDay(ev);
     const allDay = isAllDay(ev);
     if (multi && allDay) return 0;
     if (allDay) return 1;
-    if (multi) return 2;
-    return 3;
+    return 2;
   }
 
   function sortWithinDay(a, b) {
